@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ur">
+
+<head>
+    <title>text tags website</title>
+</head>
+
+<body>
+    <!---Heading(H1 to H6)--->
+
+    <h1>Heading 1</h1>
+    <h2>Heading 2</h2>
+    <h3>Heading 3</h3>
+    <h4>Heading 4</h4>
+    <h5>Heading 5</h5>
+    <h6>Heading 6</h6>
+
+    <!--Paragraph-->
+   
+    <blockquote>
+        <p>Ye ek aam paragraph hai.Paragraph tags**&ltp&gt** se content ko alag paragraph mein organize kiya jata hai.</p>
+    <p>Kuch alfaaz ko **<b>bold</b>** kiya jata hai, aur kuch ko *<i>italic</i>* kiya jata hai.aur kuch ko **<u>underline</u>** kiya jata hai .</p>
+    <P>**<strong>strong</strong>** tag important text ke liye use hota hai,aur <em>emphasized</em> tag oor dene ke liye use hota hai .</P>
+    </blockquote>
+    
+        <mark>ye text highlight kiya gaya hai .</mark><br>
+
+        <small>ye text small kiya gaya hai </small>
+    
+    <p>
+        <del>ye text deleted hai .</del>
+        <ins>ye text naya add show hoga . </ins>
+    </p>
+    <p>
+        subscript aur superscript tag ka use : Formula water ka H<sub>2</sub>O .Mathematically power :(a+b)<sup>2</sup>=a<sup>2</sup>+b<sup>2</sup>+2ab .
+    </p>
+    <hr>
+    <pre>pre tag aisa text dikhata  hai jisme spaces or line breaks count hota hai </pre>
+    
+    
+
+
+    
+</body>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</html>
